@@ -35,21 +35,6 @@ My focus is on understanding systems, identifying vulnerabilities, building prac
 - Security Automation
 - Linux Environments
 
-## Featured Projects
-
-| Project | Description | Status |
-|---|---|---|
-| H4CKSEC | Cybersecurity and programming learning ecosystem | In Progress |
-| CCD_HACKBOX | Vulnerable Linux lab for security practice | In Progress |
-| DREXON Portfolio | Personal portfolio website | In Progress |
-
-## Currently Learning
-
-- Python & C/C++
-- Web Security
-- Penetration Testing
-- AI & Automation
-
 ## Contact
 
 <p>
@@ -63,13 +48,3 @@ My focus is on understanding systems, identifying vulnerabilities, building prac
 <img src="https://img.shields.io/badge/LinkedIn-Profile-00C8FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080B12" alt="LinkedIn" />
 </a>
 </p>
-
----
-
-<div align="center">
-
-**DREXON · dr3x0n**
-
-<sub>Learn. Build. Test. Document. Improve.</sub>
-
-</div>
