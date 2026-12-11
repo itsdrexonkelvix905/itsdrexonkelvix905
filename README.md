@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/itsdrexonkelvix905/itsdrexonkelvix905/main/drexon-kelvix-banner.svg" alt="DREXON" width="100%" />
+<img src="https://raw.githubusercontent.com/itsdrexonkelvix905/itsdrexonkelvix905/main/drexon9.svg" alt="DREXON" width="100%" />
 
 <br />
 
