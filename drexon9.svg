@@ -1,0 +1,140 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1600" height="450" viewBox="0 0 1600 450">
+
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#05070B"/>
+    <stop offset="1" stop-color="#101722"/>
+  </linearGradient>
+
+  <linearGradient id="accent">
+    <stop stop-color="#168BFF"/>
+    <stop offset="1" stop-color="#FF3030"/>
+  </linearGradient>
+
+  <radialGradient id="blueGlow">
+    <stop stop-color="#168BFF" stop-opacity=".15"/>
+    <stop offset="1" stop-color="#168BFF" stop-opacity="0"/>
+  </radialGradient>
+
+  <radialGradient id="redGlow">
+    <stop stop-color="#FF3030" stop-opacity=".10"/>
+    <stop offset="1" stop-color="#FF3030" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<!-- Background -->
+<rect width="1600" height="450" fill="url(#bg)"/>
+<circle cx="1200" cy="220" r="330" fill="url(#blueGlow)"/>
+<circle cx="1500" cy="350" r="260" fill="url(#redGlow)"/>
+
+<!-- Background geometry -->
+<g stroke="#FFFFFF" stroke-opacity=".07" fill="none">
+  <path d="M0 100L250 0"/>
+  <path d="M0 135L300 0"/>
+  <path d="M1300 450L1600 150"/>
+  <path d="M1360 450L1600 210"/>
+</g>
+
+<!-- Left branding -->
+<g font-family="Arial, Helvetica, sans-serif">
+
+  <text x="130" y="105"
+        fill="#168BFF"
+        font-family="monospace"
+        font-size="15"
+        letter-spacing="5">
+    INDEPENDENT TECHNICAL WORKSPACE
+  </text>
+
+  <text x="115" y="230"
+        font-size="120"
+        font-weight="800"
+        letter-spacing="-5"
+        fill="#F5F7FA">
+    dr3x<tspan fill="#168BFF">0</tspan>n
+  </text>
+
+  <rect x="120" y="253" width="650" height="4"
+        fill="url(#accent)"/>
+
+  <text x="120" y="305"
+        fill="#168BFF"
+        font-family="monospace"
+        font-size="20"
+        letter-spacing="4">
+    COMPUTER ENGINEERING
+  </text>
+
+  <text x="120" y="344"
+        fill="#F5F7FA"
+        font-family="monospace"
+        font-size="20"
+        letter-spacing="4">
+    CYBERSECURITY / SOFTWARE
+  </text>
+
+  <text x="120" y="395"
+        fill="#8994A5"
+        font-size="19">
+    Build. Test. Understand. Secure.
+  </text>
+</g>
+
+<!-- Right geometric emblem -->
+<g transform="translate(1200 220)" fill="none">
+
+  <path d="M0 -145 L125 -72 L125 72
+           L0 145 L-125 72 L-125 -72 Z"
+        stroke="#168BFF" stroke-width="3"/>
+
+  <path d="M0 -145L0 145 M-125 -72L125 72
+           M125 -72L-125 72"
+        stroke="#168BFF" stroke-opacity=".3"/>
+
+  <path d="M0 -145L125 -72"
+        stroke="#FF3030" stroke-width="4"/>
+
+  <circle r="85" stroke="#FFFFFF"
+          stroke-opacity=".6" stroke-width="2"/>
+
+  <circle r="67" stroke="#168BFF"
+          stroke-dasharray="4 8"/>
+
+  <!-- Abstract code symbol -->
+  <path d="M-25 -12L-48 0L-25 12
+           M25 -12L48 0L25 12
+           M8 -24L-8 24"
+        stroke="#F5F7FA"
+        stroke-width="6"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <circle cx="0" cy="-145" r="6" fill="#168BFF"/>
+  <circle cx="125" cy="-72" r="6" fill="#FF3030"/>
+  <circle cx="125" cy="72" r="6" fill="#168BFF"/>
+  <circle cx="0" cy="145" r="6" fill="#FF3030"/>
+  <circle cx="-125" cy="72" r="6" fill="#168BFF"/>
+  <circle cx="-125" cy="-72" r="6" fill="#FF3030"/>
+
+</g>
+
+<!-- Circuit lines -->
+<g fill="none" stroke-width="2">
+  <path d="M1000 90H1120L1160 50H1450"
+        stroke="#168BFF"/>
+  <path d="M1000 350H1120L1160 390H1450"
+        stroke="#FF3030"/>
+  <circle cx="1000" cy="90" r="5" stroke="#168BFF"/>
+  <circle cx="1450" cy="50" r="5" stroke="#168BFF"/>
+  <circle cx="1000" cy="350" r="5" stroke="#FF3030"/>
+  <circle cx="1450" cy="390" r="5" stroke="#FF3030"/>
+</g>
+
+<!-- Bottom accent -->
+<rect y="444" width="1600" height="6" fill="#151C27"/>
+<rect y="444" width="180" height="6" fill="#168BFF"/>
+<rect x="180" y="444" width="90" height="6" fill="#FF3030"/>
+
+</svg>
