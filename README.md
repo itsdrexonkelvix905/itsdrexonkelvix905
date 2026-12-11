@@ -5,11 +5,9 @@
 
 <br />
 
-<img src="https://img.shields.io/badge/DREXON-dr3x0n-00C8FF?style=for-the-badge&labelColor=080B12" alt="DREXON" />
+<img src="https://img.shields.io/badge/DREXON-dr3x0n-168BFF?style=for-the-badge&labelColor=080B12" alt="DREXON" />
 
 ### Computer Engineering Student | Cybersecurity
-
-Building secure systems, software and practical security solutions.
 
 </div>
 
@@ -17,34 +15,7 @@ Building secure systems, software and practical security solutions.
 
 ## About
 
-I'm a Computer Engineering student interested in cybersecurity and software development.
+I'm a Computer Engineering student passionate about cybersecurity and software development.
 
-My focus is on understanding systems, identifying vulnerabilities, building practical tools and automating technical workflows.
+I focus on building secure systems, exploring vulnerabilities, developing practical tools, and understanding how technology works.
 
-## Tech Stack
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,php,bash,linux,docker,git,github,mysql&theme=dark" alt="Technology stack" />
-</p>
-
-## Cybersecurity Focus
-
-- Offensive Security & Penetration Testing
-- Web Application Security
-- Reconnaissance & Network Analysis
-- Security Automation
-- Linux Environments
-
-## Contact
-
-<p>
-<a href="https://github.com/itsdrexonkelvix905">
-<img src="https://img.shields.io/badge/GitHub-Profile-00C8FF?style=for-the-badge&logo=github&logoColor=white&labelColor=080B12" alt="GitHub" />
-</a>
-<a href="mailto:drexonkelvix@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-00C8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080B12" alt="Email" />
-</a>
-<a href="https://www.linkedin.com/in/derek-elvis-2813a63b2/">
-<img src="https://img.shields.io/badge/LinkedIn-Profile-00C8FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080B12" alt="LinkedIn" />
-</a>
-</p>
